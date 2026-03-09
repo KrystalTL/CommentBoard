@@ -9,6 +9,8 @@ import android.widget.CheckBox;
 import android.widget.ImageView;
 import android.widget.TextView;
 
+import com.example.a3.R;
+
 import java.util.ArrayList;
 
 public class ImageListAdapter extends ArrayAdapter<ImageItem> {

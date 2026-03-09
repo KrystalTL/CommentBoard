@@ -8,6 +8,8 @@ import android.widget.ArrayAdapter;
 import android.widget.ImageView;
 import android.widget.TextView;
 
+import com.example.a3.R;
+
 import java.util.ArrayList;
 
 public class SimpleImageListAdapter extends ArrayAdapter<ImageItem> {

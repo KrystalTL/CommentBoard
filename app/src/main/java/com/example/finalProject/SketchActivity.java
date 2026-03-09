@@ -18,6 +18,7 @@ import android.widget.Toast;
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
 
+import com.example.a3.R;
 import com.google.api.client.extensions.android.http.AndroidHttp;
 import com.google.api.client.http.HttpTransport;
 import com.google.api.client.json.gson.GsonFactory;
@@ -38,9 +39,10 @@ import java.util.Collections;
 import java.util.Date;
 import java.util.List;
 import java.util.Locale;
+import com.example.a3.BuildConfig;
 
 public class SketchActivity extends AppCompatActivity {
-    private final String API_KEY = "AIzaSyCxzXRipZxkT-rwrZs0MAkLYGR6OPRulWc";
+    private final String API_KEY = BuildConfig.API_KEY;
     Bitmap bmp;
     private SQLiteDatabase mydb;
 

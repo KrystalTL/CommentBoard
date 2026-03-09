@@ -16,6 +16,9 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
+import com.example.a3.R;
+import com.example.a3.BuildConfig;
+
 import org.json.JSONArray;
 import org.json.JSONObject;
 
@@ -34,7 +37,7 @@ import okhttp3.Response;
 public class CommentActivity extends AppCompatActivity {
 
     private SQLiteDatabase mydb;
-    private final String API_KEY = "AIzaSyDKss3dEdEK96bMpvoPDM0ogrgGPVh46-0";
+    private static final String API_KEY = BuildConfig.API_KEY;
     private CheckBox sketchesCheckbox;
 
     ArrayList<String> previousComments = new ArrayList<>();
@@ -195,7 +198,7 @@ public class CommentActivity extends AppCompatActivity {
     }
 
     // Call gemini method to create comments
-    void callGemini(ArrayList<String> names, String tags) {''
+    void callGemini(ArrayList<String> names, String tags) {
         Log.e("CALL_GEMINI", "API request starting!");
 
         // Build list of friend names for prompt
